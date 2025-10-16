@@ -1,0 +1,364 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.top{
+    position: sticky;
+    display: flex;
+    width: 100%;
+    background-color: rgba(128, 128, 128, 0.366);
+    padding-top: 20px;
+    color: #376A6E;
+    height: 70px;
+}
+.logo span{
+    width: 35px;
+}
+.logo{
+    display: flex;
+    color: #376A6E;
+    padding-left: 15px;
+}
+.logo h1{
+    margin-left: 3px;
+}
+.text{
+    display: flex;
+    margin-left: 23%;
+}
+.text p{
+    margin-left: 20px;
+    font-size: 27px;
+    cursor: pointer;
+}
+.top button{
+    margin-left: 20px;
+    background-color: #376A6E;
+    height: 35px;
+    width: 92px;
+    display: flex;
+    padding: 3px;
+    cursor: pointer;
+}
+.top button img{
+    width: 25px;
+}
+.top button span{
+    padding-left: 5px;
+    font-weight: bolder;
+    font-size: larger;
+}
+.bar{
+    display: flex;
+    margin-left: 25px;
+}
+.bar input{
+    height: 35px;
+    width: 250px;
+}
+.bar button{
+    width: 45px;
+    margin-left: -1px;
+    height: 37.2px;
+    padding: 3px;
+}
+.text p:hover{
+    text-decoration: underline;
+}
+.slide{
+    height: 600px;
+    border: 2px solid #376a6e9b;
+    overflow: hidden;
+    box-shadow: 2px 2px 2px 2px #181111ab;
+    position: relative;
+    border-width: 2px;
+    padding-top: 20px;
+    align-items: center;
+    padding-left: 20px;
+    width: 100%;
+    background-color: #87929307;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.words{
+    inset: 0;
+    position: absolute;
+    display: none;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+.words.active{
+    display: flex;
+}
+.head button{
+    height: 30px;
+    width: 100px;
+    background-color: rgba(220, 20, 60, 0.758);
+    border: none;
+    border-radius: 2px;
+    font-weight: bolder;
+    font-size: 18px;
+}
+.head h1{
+    margin-top: 15px;
+    font-size: 38px;
+}
+.head p{
+    margin-top: 7px;
+    font-weight: bold;
+    font-size: 25px;
+}
+.pic{
+   width: 65px;
+}
+.rating img{
+    padding-left: 20px;
+    padding-bottom: 5px;
+}
+.rating{
+    display: flex;
+    padding-top: 15px;
+    
+}
+#o{
+    height: 45px;
+}
+.rating p{
+    padding-top: 7px;
+    padding-left: 5px;
+    font-size: 18px;
+}
+.price h2{
+    color: #376A6E;
+    font-size: 30px;
+    
+}
+.price{
+    display: flex;
+}
+.price p{
+    padding-left: 22px;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: line-through;
+}
+.list{
+    padding-left: 15px;
+    padding-top: 10px;
+}
+.list li::marker{
+    color: #376A6E;
+}
+.buy{
+    padding-top: 20px;
+    display: flex;
+}
+.buy button{
+    display: flex;
+    height: 50px;
+    width: 150px;
+    cursor: pointer;
+}
+.buy button img{
+    width: 80px;
+    height: 45px;
+    margin-left: -35px;
+    padding-left: 40px;
+}
+#activ img{
+    margin-top: 5px;
+    width: 50%;
+    height: 40px;
+}
+#activ{
+    background-color: #376A6E;
+}
+#sapa{
+    margin-left: 15px;
+}
+.buy button h3{
+    margin-top: 9px;
+    margin-left: 7px;
+}
+.end img{
+    margin-left: 70px;
+    border: 40px #376A6E solid;
+    border-radius: 7px;
+    box-shadow: 1px 1px 1px 1px;
+    width: 85%;
+    height: 85%;
+}
+.web{
+    background-color: #376a6e41;
+    text-decoration: none;
+    border: none;
+}
+#a{
+    width: 50%;
+    padding-left: 30px;
+}
+#b{
+    width: 50%;
+}
+#c{
+    width: 55%;
+    padding-top: 50px;
+}
+#d{
+    width: 55%;
+}
+.next img{
+    height: 32px;
+}
+
+.prev{
+    left: 0;
+}
+.next{
+    right: 0;
+}
+.displaySlide{
+    display: contents;
+}
+button.prev,
+button.next{
+    position: absolute;
+    top: 50%;
+    cursor: pointer;
+    transform: translateY(-50%);
+    background-color: rgba(156, 149, 149, 0.5);
+}
+button.prev:hover,
+button.next:hover{
+    background-color: rgba(156,149,149,0.7);
+}
+#e{
+    padding-top: 80px;
+    width: 60%;
+    height: 115%;
+}
+.category{
+    padding-bottom: 55px;
+    margin-top: 40px;
+    border-bottom: #376A6E 1.5px solid;
+    color: white;
+}
+.par{
+    align-items: center;
+    justify-items: center;
+    color: #376A6E;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.par h1{
+    font-weight: 1100;
+    font-size: 45px;
+}
+.par p{
+    padding-top: 15px;
+    font-weight: bold;
+    font-size: 22px;
+}
+.first_section{
+    display: flex;
+    padding-top: 40px;
+}
+.part{
+    width: 27%;
+    padding-left: 15px;
+    border: 1.5px #376A6E solid;
+    height: 170px;
+    border-radius: 7px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#ooo{
+    margin-left: 5%;
+    cursor: pointer;
+    padding: 20px;
+    justify-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 2px 2px rgb(51, 51, 51);
+}
+#oo{
+    margin-left: 6%;
+    cursor: pointer;
+    padding: 20px;
+    justify-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 2px 2px rgb(51, 51, 51);
+}
+#oa{
+    justify-items: center;
+    justify-content: center;
+    margin-left: 5%;
+    height: 170px;
+    padding: 20px;
+    cursor: pointer;
+    box-shadow: 2px 2px 2px 2px rgb(51, 51, 51);
+}
+#oa img{
+    width: 75px;
+    margin-left: 135px;
+}
+#oo img{
+    width: 75px;
+    margin-left: 120px;
+}
+#ooo img{
+    width: 75px;
+    margin-left: 120px;
+}
+#oa:hover,
+#oo:hover,
+#ob:hover,
+#ooo:hover{
+    background-color: #376A6E;
+    color: #f5f5f5;
+}
+.second_section{
+    display: flex;
+    padding-top: 40px;
+}
+#ob{
+    justify-items: center;
+    justify-content: center;
+    margin-left: 5%;
+    height: 170px;
+    padding: 20px;
+    cursor: pointer;
+    box-shadow: 2px 2px 2px 2px rgb(51, 51, 51);
+}
+#ob img{
+    width: 75px;
+    margin-left: 115px;
+}
+.ending{
+    display: flex;
+    padding-top: 40px;
+    padding-bottom: 50px;
+    background-color: #376A6E;
+    color: white;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    
+}
+#x{
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    width: 27%;
+    padding-left: 15px;
+    height: 100px;
+    border-radius: 7px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+#x img{
+    width: 75px;
+    color: white;
+    margin-left: 120px;
+}
